@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشکده</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.rtl.min.css" />
+  </head>
+  <body>
+    <header class="nav py-3">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="right">
+            <p class="mb-0">فروشگاه</p>
+          </div>
+          <div class="left d-flex align-items-center">
+            <span class="text-white">خرید آسان-تحویل سریع</span>
+            <a href="signin .html" class="signin">ورود</a>
+            <a href="signup.html" class="signup">ثبت نام</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="start">
+        <div class="container">
+          <div class="right">
+            <h4>فروشگاه نمونه-نشان دهید چه چیزی میفروشید</h4>
+            <p>
+              این پروژه فقط با CSS , HTML , Bootstrap ساخته شده-سه حالت نمایش:
+              Flex(Flexbox) , Grid (CSS Grid) و Responsive <br>(Bootstrap grid).
+            </p>
+          </div>
+          <div class="left">
+            <a class="offer">پیشنهاد ویژه</a>
+            <a href="#responsive">Responsive</a>
+            <a href="#flex">Flex</a>
+            <a href="#Grid">grid</a>
+          </div>
+        </div>
+      </div>
+      <div class="container my-2">
+        <div class="row">
+          <div class="col-lg-3 mb-2 mb-lg-0">
+            <div class="card" style="top: 20px">
+              <div class="card-body">
+                <h5 class="mb-3">فیلترها</h5>
+                <div class="mb-3">
+                  <label class="form-label">دسته</label>
+                  <select class="form-select">
+                    <option selected>همه</option>
+                    <option>خانه و آشپزخانه</option>
+                    <option>مد و پوشاک</option>
+                    <option>الکترونیک</option>
+                  </select>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label">قیمت</label>
+                  <input
+                    type="range"
+                    class="form-range"
+                    min="0"
+                    max="5000000"
+                    step="100000"
+                  />
+                </div>
+
+                <button class="btn btn-secondary w-100 mb-2">اعمال</button>
+                <button class="btn btn-dark w-100">ریست</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-9">
+            <div class="off ">
+              <h3 id="Grid">Grid - Css Grid Layout</h3>
+              <div class="offcontainer">
+                <div class="off-items">
+                    <img src="img/pic1.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>هدفون بلوتوث مدل x1</h5>
+                    <h6>کیفیت صدای عالی و شارژدهی 30 ساعت</h6>
+                    <h3>1,390,000 تومان</h3>
+                    <h2>پرفروش</h2>
+                    <h4>ارسال رایگان برای سفارش بالای 1,500,000</h4>
+                </div>
+                <div class="off-items">
+                    <img src="img/pic2.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>کتاب آموزش طراحی</h5>
+                    <h6>منتشر2024 و نویسنده جیوانی</h6>
+                    <h3>120,000 تومان</h3>
+                    <h2 class="sale">در انبار</h2>
+                </div>
+                <div class="off-items">
+                    <img src="img/pic3.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>ساعت هوشمند سری z</h5>
+                    <h6>نمایشگر آمولد , ضد آب</h6>
+                    <h3>2,100,000 تومان</h3>
+                    <h2 class="new">جدید</h2>
+                </div>
+                <div class="off-items">
+                    <img src="img/pic4.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>کیف لپ تاپ 15 اینچ</h5>
+                    <h6>جایگاه های متعدد , سبک</h6>
+                    <h3>540,000 تومان</h3>
+                    <h2 class="sale">ارسال فوری</h2>
+                </div>
+                <div class="off-items">
+                    <img src="img/pic5.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>کفش اسپرت مدل R</h5>
+                    <h6>راحت و سبک</h6>
+                    <h3>980,000 تومان</h3>
+                    <h2 class="sale">موجود</h2>
+                </div>
+                <div class="off-items">
+                    <img src="img/pic6.webp" alt="item1" class="img-fluid mx-auto d-block"/>
+                    <h5>ماگ سرامیکی</h5>
+                    <h6>ظرفیت 350 میلی لیتر</h6>
+                    <h3>450,000</h3>
+                    <h2 class="sale">ارسال 2-3 روزه</h2>
+                    <br/>
+                </div>
+              </div>
+            </div>
+             <div class="flex">
+              <h3 id="flex">Flex - Flexbox Lauout</h3>
+              <br>
+              <div class="flex-container">
+                <div class="off-items2">
+                    <img src="img/pic7.webp" alt="item1" class="img-fluid"/>
+                    <h5>کابل شارژ سریع</h5>
+                    <h6>طول 1.5 متر</h6>
+                    <div class="end d-flex justify-content-between align-items-center">
+                      <h3>350,000 تومان</h3>
+                      <h2 class="sale">مشاهده</h2>
+                    </div>
+                </div>
+                <div class="off-items2">
+                    <img src="img/pic8.webp" alt="item1" class="img-fluid" />
+                    <h5>دوربین فیلم برداری اکشن</h5>
+                    <h6>4k , ضد آب</h6>
+                    <div class="end d-flex justify-content-between align-items-center">
+                      <h3>3,990,000 تومان</h3>
+                      <h2 class="sale">مشاهده</h2>
+                    </div>
+                </div>
+                <div class="off-items2">
+                    <img src="img/pic9.webp" alt="item1" class="img-fluid"/>
+                    <h5>لامپ رومیزی LED</h5>
+                    <h6>نور قابل تنظیم</h6>
+                    <div class="end d-flex justify-content-between align-items-center">
+                      <h3>220,000 تومان</h3>
+                      <h2 class="sale">مشاهده</h2>
+                    </div>
+                </div>
+              </div>
+            </div>
+            <div class="grid my-5">
+              <h2 class="text-center mb-4" id="responsive">Responsive — Bootstrap grid</h2>
+              <div class="row g-4">
+                <div class="col-md-3 col-12 col-sm-6">
+                  <div class="card2 h-100 text-center">
+                    <div class="card-body2 ز">
+                      <img src="img/pic10.webp" alt="" class="card-img-top img-fluid">          
+                      <p class="mt-2">لامپ هوشمند</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p class="text-primary">125,000 </p>
+                        <span><button class="btn2">خرید</button></span>        
+                        </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-12 col-sm-6">
+                  <div class="card2 h-100 text-center">
+                    <div class="card-body2">
+                      <img src="img/pic11.webp" alt="" class="card-img-top img-fluid">          
+                      <p class="mt-2">پاوربانک 20000</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p class="text-primary">430,000</p>
+                        <span><button class="btn2">خرید</button></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-12 col-sm-6">
+                  <div class="card2 h-100 text-center">
+                    <div class="card-body2">
+                      <img src="img/pic12.webp" alt="" class="card-img-top img-fluid">          
+                      <p class="mt-2">بند ساعت سیلیکونی</p>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p class="text-primary">43,000</p>
+                        <span><button class="btn2">خرید</button></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-12 col-sm-6">
+                  <div class="card2 h-100 text-center">
+                   <div class="card-body2">
+                    <img src="img/pic13.webp" alt="" class="card-img-top img-fluid">          
+                    <p class="mt-2">قاب گوشی شفاف</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <p class="text-primary">190,000</p>
+                      <span><button class="btn2">خرید</button></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+    </main>
+    <footer>
+      <div class="container pt-4 mb-5">
+        <div class="right">
+          <h5>فروشکده</h5>
+          <p>کپی رایت © همهۀ حقوق محفوظ است.</p>
+        </div>
+        <div class="left">
+          <p>طراحی شده با &#10084;&#65039;- فقط css,HTML و Bootstrap</p>
+        </div>
+      </div>
+    </footer>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+* {
+  direction: rtl;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  font-size: 16px;
+  margin: 0px;
+}
+
+a {
+  text-decoration: none;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 30px !important;
+  background-color: white;
+  box-shadow: 0 0 20px rgb(199, 199, 199);
+  border-radius: 10px;
+  width: 350px !important;
+  margin-top: 50px;
+  line-height: 30px;
+}
+.container h3 {
+  font-size: 1.4em;
+  text-align: center;
+}
+.container input {
+  width: 290px;
+  border: 1px solid #dadada;
+  border-radius: 5px;
+  transition: all 0.3s;
+  outline: none;
+}
+.container label {
+  font-size: 0.8em;
+  color: black;
+  font-weight: bold;
+}
+.pass {
+  margin-top: 10px;
+}
+.container input[type="submit"] {
+  text-align: center;
+  margin-top: 20px;
+  width: 290px;
+  background-color: #2e3192;
+  border-radius: 7px;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9em;
+  padding: 2px;
+}
+.container .then {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #888888;
+  text-decoration: none;
+  font-weight: bold;
+}
+.container input[type="submit"]:hover {
+  color: black;
+  background-color: white;
+  transition: ease 0.3s;
+}
+
+/* اونقدری که باید قشنگ نیست بعدا اصلاحش کن ریسپانسیوو */
+/* استایل‌های اصلی container */
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+/* ریسپانسیو برای تبلت */
+@media (max-width: 768px) {
+  .container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .box {
+    padding: 25px !important;
+    width: 100%;
+  }
+
+  .container input[type="email"],
+  .container input[type="password"] {
+    width: 100%;
+  }
+}
+
+/* ریسپانسیو برای موبایل */
+@media (max-width: 480px) {
+  .container {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 0 10px;
+  }
+
+  .box {
+    padding: 20px !important;
+    margin-top: 20px;
+  }
+
+  .container h3 {
+    font-size: 1.2em;
+  }
+
+  .container input[type="email"],
+  .container input[type="password"],
+  .container input[type="submit"] {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .container input[type="submit"] {
+    padding: 10px;
+  }
+}
+
+/* برای صفحه‌های بزرگ */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 450px;
+  }
+}

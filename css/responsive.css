@@ -1,0 +1,74 @@
+/* موبایل‌های خیلی کوچک (کمتر از 576px) */
+@media (max-width: 575.98px) {
+  /* استایل مخصوص موبایل کوچک */
+  .offcontainer {
+    grid-template-columns: repeat(1, 1fr);
+    align-items: center;
+  }
+  .off-items {
+    padding-bottom: 50px;
+  }
+  .off-items img {
+    align-items: center;
+    align-self: center;
+  }
+  .off-items2 {
+    flex: 1 1 100%; /* باکس سوم کل عرض رو بگیره و بره زیر */
+  }
+  .grid h2 {
+    font-size: 1.5em;
+  }
+  footer .container .right,
+  footer .container .left {
+    position: static; /* حذف absolute فقط در موبایل */
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  footer .container {
+    display: block;
+    text-align: center;
+    padding: 20px;
+  }
+}
+
+/* موبایل‌های معمولی (576px تا 767px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* استایل مخصوص موبایل معمولی */
+  .offcontainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .off-items2 {
+    flex: 50% 50% 1; /* هر کدوم نصف عرض */
+  }
+  .off-items2:nth-child(3) {
+    flex: 1 1 100%; /* باکس سوم کل عرض رو بگیره و بره زیر */
+  }
+}
+
+/* تبلت‌ها (768px تا 991px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* استایل مخصوص تبلت */
+  .offcontainer {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* لپ‌تاپ‌ها و دسکتاپ‌های کوچک (992px تا 1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* استایل مخصوص دسکتاپ کوچک */
+  .offcontainer {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* دسکتاپ‌های بزرگ (1200px تا 1399px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  /* استایل مخصوص دسکتاپ بزرگ */
+}
+
+/* مانیتورهای خیلی بزرگ (1400px به بالا) */
+@media (min-width: 1400px) {
+  /* استایل مخصوص مانیتور بزرگ */
+}
